@@ -26,6 +26,7 @@
 <div class="admin-section"><h3>Bookings</h3><p class="status-note">This is a standalone HTML website: bookings, ticket edits, venue edits and QR are stored only in this browser. They do not automatically sync to other visitors' devices. Admin password inside a public HTML file is not secure for a live public booking system; a backend/database is needed for shared secure management.</p><div class="admin-wrap"><table><thead><tr><th>No.</th><th>Name</th><th>Mobile</th><th>Pass</th><th>Qty</th><th>Total</th><th>Status</th><th>Action</th></tr></thead><tbody id="bookingRows"></tbody></table></div></div><button class="btn ghost" onclick="logoutAdmin()">Logout</button></div></section>
 </main><footer>© 2026 EventPass · New Year Eve Celebration</footer>
 <script>
+ const API_URL = "https://script.google.com/macros/s/AKfycbwoduUFquQbWFOAvfQ5ebTxNMq0c2psDZPdc9I7RObYftLAehWxCbXuocNBPHr13ZhQTg/exec";
 const ADMIN_PASSWORD="ayush4511";const WHATSAPP="917350745426";const MAP_DEFAULT="https://share.google/UAcRKnpnWB1oeFXdp";
 const DEFAULT_TICKETS=[
  {id:"single",name:"Single Pass",price:2499,people:1,description:"1 person · Unlimited food & drinks",tag:"Unlimited Treats"},
